@@ -1,0 +1,8 @@
+**File Handling/Try and Except**: In this lab we’ll write a program to read through a file containing information about fuel economy and output the results to a file above a threshold that the user gives. If the user wants to see all vehicles with a combined mpg greater than 50, then your program will output that information to the file of their choosing. The information is tab-delimited. When you read a line from the file, the values are separated by the tab character \t. There are many ways to split this string data.
+
+Ans:[Image1] https://github.com/keagoncm21/CS101L/blob/main/assignment%207/Screenshots/outfilescreenshot.PNG [Image2] https://github.com/keagoncm21/CS101L/blob/main/assignment%207/Screenshots/Outputscreenshot.PNG [Image3]https://github.com/keagoncm21/CS101L/blob/main/assignment%207/Screenshots/MainComment.PNG [Image4] https://github.com/keagoncm21/CS101L/blob/main/assignment%207/Screenshots/Codescreenshot.PNG
+
+There are three functions, getfile(), getfuelecon()), and getouput().
+getfile() retrieves a file based on userinput. It reads the file, and returns it in a way the rest of the program can use it to ouput to the other file.
+getfuelecon() asks the user what combined mpg they want in a car. The program validates the user's answer.
+getouput() goes through the file from getfile() and then outputs lines of cars to a user decided output file based on the given mpg. 
